@@ -1,13 +1,12 @@
 ## Cuddle Market
-- [About](Home)
-- [Team](Team)
-- [Backend Team Rule](Team-Rule)
+- [About](https://github.com/codestates/hidden_track/wiki/Home)
+- [Team](https://github.com/codestates/hidden_track/wiki/Team)
+- [Backend Team Rule](https://github.com/codestates/hidden_track/wiki/Team-Rule)
 
 
 ## 기획
 
-- [Requirements](Requirements)
-- [DB Schema] (DB Schema)
-- [API](API)
-- [Prototype](Prototype)
-- [Stacks](Stacks)
+- [Requirements](https://github.com/codestates/hidden_track/wiki/Requirements)
+- [DB Schema](https://github.com/codestates/hidden_track/wiki/Schema)
+- [API](https://github.com/codestates/hidden_track/wiki/API)
+- [Stacks](https://github.com/codestates/hidden_track/wiki/Stacks)
