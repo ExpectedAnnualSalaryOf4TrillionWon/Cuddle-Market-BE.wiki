@@ -65,6 +65,6 @@ design | CSS 등 사용자 UI 디자인 변경 (tailwind 사용시)
 
 ### Back End Dev Rules
 1. 앱 구조 및 책임 분리
-- 기능 단위로 앱을 나눕니다 (ex. users, products, transactions 등)
-- 각 앱은 models.py, serializers.py, views.py, urls.py 구조로 구성합니다
-- 공통 로직은 utils.py, permissions.py 등으로 분리합니다
+   - 기능 단위로 앱을 나눕니다 (ex. users, products, transactions 등)
+   - 각 앱은 models.py, serializers.py, views.py, urls.py 구조로 구성합니다
+   - 공통 로직은 utils.py, permissions.py 등으로 분리합니다
