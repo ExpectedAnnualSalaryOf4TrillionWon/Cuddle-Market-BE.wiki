@@ -72,7 +72,7 @@ design | CSS 등 사용자 UI 디자인 변경 (tailwind 사용시)
    - RESTful API 형식으로 작성합니다 (GET /api/users/, POST /api/login/)
    - 요청/응답은 모두 JSON 형식
    - 응답 형식은 아래처럼 통일합니다.
-     ```{
+     ```json {
          "status": 200,
          "message": "성공",
          "data": { ... }
