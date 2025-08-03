@@ -9,4 +9,3 @@
 - [Requirements](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-BE/wiki/Requirements)
 - [DB Schema](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-BE/wiki/Schema)
 - [API Docs](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-BE/wiki/API)
-- [Stacks](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-BE/wiki/Stacks)
