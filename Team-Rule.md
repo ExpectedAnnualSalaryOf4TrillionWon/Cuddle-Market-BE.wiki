@@ -86,7 +86,6 @@ design | CSS 등 사용자 UI 디자인 변경 (tailwind 사용시)
      ### 테스트 결과
      ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 동작해야 합니다. 결과물에 대한 스크린샷, GIF, 혹은 라이브 데모가 가능하도록 샘플API를 첨부할 수도 있습니다.```
 
-
 ### Back End Dev Rules
 1. 앱 구조 및 책임 분리
    - 기능 단위로 앱을 나눕니다 (ex. users, products, transactions 등)
