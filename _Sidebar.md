@@ -7,7 +7,7 @@
 ## 기획
 
 - [Requirements](Requirements)
-- [DB Schema](https://github.com/codestates/hidden_track/wiki/Schema)
+- [DB Schema](DB-Schema)
 - [API](API)
 - [Prototype](Prototype)
 - [Stacks](Stacks)
