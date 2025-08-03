@@ -1,5 +1,5 @@
 ## Cuddle Market
-- [About](https://github.com/codestates/hidden_track/wiki/Home)
+- [About](Home)
 - [Team](https://github.com/codestates/hidden_track/wiki/Team)
 - [Backend Team Rule](https://github.com/codestates/hidden_track/wiki/Team-Rule)
 
