@@ -1,6 +1,6 @@
 ## Cuddle Market
-- [About](Home)
-- [Team](https://github.com/codestates/hidden_track/wiki/Team)
+- [About](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-BE/wiki/Home)
+- [Team](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-BE/wiki/Team)
 - [Backend Team Rule](https://github.com/codestates/hidden_track/wiki/Team-Rule)
 
 
