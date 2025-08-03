@@ -7,7 +7,7 @@
 ## 기획
 
 - [Requirements](Requirements)
-- [DB Schema](DB-Schema)
+- [DB Schema](DB Schema)
 - [API](API)
 - [Prototype](Prototype)
 - [Stacks](Stacks)
