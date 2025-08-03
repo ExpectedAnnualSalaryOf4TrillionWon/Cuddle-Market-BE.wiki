@@ -76,5 +76,5 @@ design | CSS 등 사용자 UI 디자인 변경 (tailwind 사용시)
          "status": 200,
          "message": "성공",
          "data": { ... }
-        }```
-
+        }
+        ```
