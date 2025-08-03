@@ -63,6 +63,13 @@ test | 계좌 조회 테스트 코드 추가
 chore | requirements.txt 정리
 design | CSS 등 사용자 UI 디자인 변경 (tailwind 사용시)
 
+## PR 컨벤션
+- PR 제목<br>
+   - 포지션의 첫글자는 대문자로 작성합니다.<br>
+`[포지션] #PR넘버 / 커밋타입: 커밋메세지`<br>
+( 예시: [Client] #88 / Fix: 기본 CRUD 기능 작성 )
+
+
 ### Back End Dev Rules
 1. 앱 구조 및 책임 분리
    - 기능 단위로 앱을 나눕니다 (ex. users, products, transactions 등)
