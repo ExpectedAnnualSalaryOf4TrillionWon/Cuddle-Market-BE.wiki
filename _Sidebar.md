@@ -8,4 +8,4 @@
 
 - [Requirements](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-BE/wiki/Requirements)
 - [DB Schema](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-BE/wiki/DB-Schema)
-- [API Docs](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-BE/wiki/API)
+- [API Docs](https://editor.swagger.io/)
